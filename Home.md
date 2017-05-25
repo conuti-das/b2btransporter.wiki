@@ -21,6 +21,8 @@ Die aktuellen Entwicklungen sind hier zu finden : (https://huboard.com/conuti-da
 
 [![Stories in Ready](https://badge.waffle.io/conuti-das/b2btransporter.svg?label=bug&title=bug)](https://huboard.com/conuti-das/b2btransporter#/) [![Stories in Ready](https://badge.waffle.io/conuti-das/b2btransporter.svg?label=enhancement&title=Enhancment)](https://huboard.com/conuti-das/b2btransporter#/)
 
+Versionsinformationen (https://github.com/conuti-das/b2btransporter/blob/master/VERSION.md)
+
 ## Update auf Version 1.40 von Version 1.3x 
 
 Vor dem Update sollten alle Tabellen gelöscht werden und der Installer erneut ausgeführt werden (siehe Installation)
@@ -64,7 +66,8 @@ Es empfiehlt sich diese Datei unter Tomcat/conf/cbts/ abzulegen, damit diese bei
 
 ### Installation ausführen
 
-Im letzten Schritt werden Tabellen angelegt und mit Default Daten gefüllt. Dazu muss nach dem Starten des Tomcats die Adresse http://<servername>:<port>/ctbs aufgerufen werden. Der Transporter erkennt ob er im Master Modus operiert und wird dann durch die Installation führen.
+Im letzten Schritt werden Tabellen angelegt und mit Default Daten gefüllt. Dazu muss nach dem Starten des Tomcats die Adresse http://servername:port/cbts aufgerufen werden. Der Transporter erkennt den Master Modus operiert und wird dann durch die Installation führen.
 
 Sollte die Anwendung nicht starten, findet sich im b2b-transporter.log File ein Hinweis auf das Problem. 
+
 
