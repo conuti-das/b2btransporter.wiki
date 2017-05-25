@@ -68,17 +68,3 @@ Im letzten Schritt werden Tabellen angelegt und mit Default Daten gefüllt. Dazu
 
 Sollte die Anwendung nicht starten, findet sich im b2b-transporter.log File ein Hinweis auf das Problem. 
 
-## Versionen
-
-# 1.40 (24.05.2017)
-
-*  
-
-
-# 1.39 (19.05.2017)
-
-* Applikation Error beim Löschen von Transportaufträgen behoben **BUG** [#3](/conuti-das/b2btransporter/issues/3)
-
-* Transportitem Editor eingeführt **ENHANCEMENT** [#2](/conuti-das/b2btransporter/issues/2)
-
-* Detail Ansicht verschlankt **ENHANCEMENT**  [#1](/conuti-das/b2btransporter/issues/1)
