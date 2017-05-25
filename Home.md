@@ -35,26 +35,38 @@ Beispiel cbts.xml :
 
 ```
 <Context path="/cbts" reloadable="true" crossContext="true">
-    <Resources
+   <Resources
         cachingAllowed="true"
-        cacheMaxSize="100000"
-    />
-		  <Resource name="jdbc/b2bbp"
-						auth="Container"
-						type="javax.sql.DataSource"
-						factory="org.apache.tomcat.jdbc.pool.DataSourceFactory"
-						driverClassName="org.postgresql.Driver"
-						url="jdbc:postgresql://localhost:5432/b2b"
-						username="admin"
-						password="***"					 
-						maxActive="100" 
-						maxIdle="10" 
-						maxWait="-1"
-						 />
-				  
-						
+        cacheMaxSize="100000"/>
+   <Resource name="jdbc/b2bbp"
+		auth="Container"
+		type="javax.sql.DataSource"
+		factory="org.apache.tomcat.jdbc.pool.DataSourceFactory"
+		driverClassName="org.postgresql.Driver"
+		url="jdbc:postgresql://localhost:5432/b2b"
+		username="admin"
+		password="***"					 
+		maxActive="100" 
+		maxIdle="10" 
+		maxWait="-1"
+		 />
 </Context>
 ```
+### Webarchiv deployen
+
+Dateien in Tomcat webapps Verzeichnis kopieren. Die Auslieferung cbts.zip muss direkt ins Tomcat Webapps Verzeichnis kopiert und entpackt werden.
+
+### Konfigurationsanpassungen
+
+Unter webapps/cbts/WEB-INF/applcation/conf befinden sich die Konfigurationsdatei cbts.conf. Hier wird der Slave oder Master Modus gesetzt indem der entsprechende Bereich auskommentiert wird. Diese Datei im Tomcat Root/conf/cbts/cbts.conf ablegen (der Speicherort kann in der application.conf angepasst werden). Nach Speicherung der Konfiguration kann der Tomcat gestartet werden. 
+
+Es empfiehlt sich diese Datei unter Tomcat/conf/cbts/ abzulegen, damit diese bei zukünftigen Updates nicht wieder angepasst werden muss.
+
+### Installation ausführen
+
+Im letzten Schritt werden Tabellen angelegt und mit Default Daten gefüllt. Dazu muss nach dem Starten des Tomcats die Adresse http://<servername>:<port>/ctbs aufgerufen werden. Der Transporter erkennt ob er im Master Modus operiert und wird dann durch die Installation führen.
+
+Sollte die Anwendung nicht starten, findet sich im b2b-transporter.log File ein Hinweis auf das Problem. 
 
 ## Versionen
 
@@ -65,8 +77,8 @@ Beispiel cbts.xml :
 
 # 1.39 (19.05.2017)
 
-#3 Fehler beim Löschen von Transportaufträge _bug_ 
+* Applikation Error beim Löschen von Transportaufträgen behoben **BUG** [#3](/conuti-das/b2btransporter/issues/3)
 
-#2 Transportitem Editor _enhancement_ 
+* Transportitem Editor eingeführt **ENHANCEMENT** [#2](/conuti-das/b2btransporter/issues/2)
 
-#1 Detail Ansicht verschlanken _enhancement_ 
+* Detail Ansicht verschlankt **ENHANCEMENT**  [#1](/conuti-das/b2btransporter/issues/1)
